@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Mirusna/leetcode/tree/master/0001-two-sum) |
 | [1408-string-matching-in-an-array](https://github.com/Mirusna/leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1929-concatenation-of-array](https://github.com/Mirusna/leetcode/tree/master/1929-concatenation-of-array) |
 ## String
@@ -20,4 +21,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Mirusna/leetcode/tree/master/1929-concatenation-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Mirusna/leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->

@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/Mirusna/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [1408-string-matching-in-an-array](https://github.com/Mirusna/leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mirusna/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String Matching
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/Mirusna/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mirusna/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Linked List
 |  |

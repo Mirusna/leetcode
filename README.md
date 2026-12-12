@@ -9,10 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Mirusna/leetcode/tree/master/0001-two-sum) |
 | [1408-string-matching-in-an-array](https://github.com/Mirusna/leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1929-concatenation-of-array](https://github.com/Mirusna/leetcode/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mirusna/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
 | [1408-string-matching-in-an-array](https://github.com/Mirusna/leetcode/tree/master/1408-string-matching-in-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mirusna/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String Matching
 |  |
 | ------- |
@@ -25,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mirusna/leetcode/tree/master/0001-two-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mirusna/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
